@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<style>
+
+body{
+    background-color: bisque;
+    margin: 0px;
+    padding: 0px;
+    font-family: "Playfair Display";
+}
+nav{
+width: 100vw;
+height: 90px;
+padding-top: 10px ;
+background-color: beige;
+border-bottom: 1px solid #e6e6e6;
+
+
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.15);
+    
+}
+
+nav a{
+
+    
+    text-decoration: none;
+    color: brown;
+    transition: background 1.5s, transform 1s;
+    font-size: 25px;
+    cursor: pointer;
+}
+nav a:hover{
+    background-color: darkred;
+    color: white;
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.25);
+}
+
+
+.flexdiv{
+    margin-left: 25px;
+    background-color: darkred;
+    box-shadow: 15px 20px 20px gray;
+    width: 97vw;
+    height: 400px;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 25px;
+}
+
+
+
+.flexchild{
+padding-top: 25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
+
+
+
+<body>
+
+    <h1 style="letter-spacing: 5px; text-indent: 20px; text-align: center;">Nelvo</h1>
+    <nav>
+        <ul>
+            <li><a href="#" class="link">Home</a></li>
+            <li><a href="#" class="link">About</a></li>
+            <li><a href="#" class="link">Products</a></li>
+            <li><a href="#" class="link">New Year Edition</a></li>
+            <li><a href="#" class="link">Summer Collections</a></li>
+            <li><a href="#" class="link">Black Friday</a></li>
+            <li><a href="#" class="link">Germany Fashion</a></li>
+            <li><a href="#" class="link">Celebrities</a></li>
+            <li><a href="#" class="link">Models</a></li>
+            <li><a href="#" class="link">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2 style="text-indent: 20px;">Warum das ist sehr schön?</h2>
+    </main>
+
+<div class="flexdiv">
+    <div class="flexchild"><img src="images/zara1.png" alt="" /><p style="text-align: center;">Collection 1</p></div>
+    <div class="flexchild"><img src="images/zara3.png" alt="" /><p style="text-align: center;">Collection 2</p></div>
+    <div class="flexchild"><img src="images/zara4.png" alt="" /><p style="text-align: center;">Collection 3</p></div>
+   
+</div>
+
+<footer style="text-align: center; padding: 30px 0; color: #666; font-size: 14px;">
+    <p>©2025 Official Nelvo Fashion-All rights reserved.</p>
+</footer>
+
+
+
+</body>
+</html>
